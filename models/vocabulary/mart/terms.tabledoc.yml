@@ -18,7 +18,7 @@ columns:
     title: 種類
     description: class・property・datatype。それ以外は RDF の型の URI
     dimension: categorical
-  - name: deprecated
+  - name: is_deprecated
     title: 非推奨
     description: 非推奨になった語なら true
   - name: label_ja
@@ -39,4 +39,4 @@ columns:
     description: このプロパティの値の型。複数のときは | 区切り
   - name: source_sha256
     title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_file の sha256 に当たります
+    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります

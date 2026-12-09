@@ -32,5 +32,5 @@ contributors:
 spatial_coverage: [JP]
 update_frequency: irregular
 schemas:
-  - name: vocab
+  - name: vocabulary
     title: 語彙
