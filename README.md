@@ -15,8 +15,8 @@
 
 | テーブル | 内容 |
 | --- | --- |
-| `vocab.term` | コア語彙の語。1 行が 1 語（クラス・プロパティ・データ型、309 語） |
-| `vocab.class_property` | クラスが持てるプロパティ。1 行がクラスとプロパティの組 |
+| `vocabulary.terms` | コア語彙の語。1 行が 1 語（クラス・プロパティ・データ型、309 語） |
+| `vocabulary.class_properties` | クラスが持てるプロパティ。1 行がクラスとプロパティの組 |
 
 ## 使い方
 
@@ -24,12 +24,12 @@
 
 ```sql
 SELECT name, kind, label_ja, domain, range
-FROM imi.vocab.term
+FROM imi.vocabulary.terms
 WHERE name LIKE '%コード';
 ```
 
 ## 収録範囲の注意
 
 - 語の名前は日本語だけです。英語のラベル（`label_en`）は多くの語にありません
-- `vocab.class_property` は RDF スキーマの `owl:Restriction` から作っています。上位のクラスから受け継ぐプロパティは、上位のクラスの行にだけあります（住所型の行に事物型のプロパティは出ません）
+- `vocabulary.class_properties` は RDF スキーマの `owl:Restriction` から作っています。上位のクラスから受け継ぐプロパティは、上位のクラスの行にだけあります（住所型の行に事物型のプロパティは出ません）
 - `parent`・`domain`・`range` は、値が複数あるとき `|` 区切りで入っています
