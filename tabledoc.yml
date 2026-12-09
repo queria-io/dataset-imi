@@ -1,10 +1,17 @@
 $schema: https://tabledoc.queria.io/schemas/dataset/v1.json
 name: imi
-title: IMI 共通語彙基盤 コア語彙
-description: |-
-  IMI 共通語彙基盤のコア語彙 2.4.2 です。住所・施設・組織・人などを記述するための語（クラスとプロパティ）を、URI・ラベル・説明・定義域・値域とともに収録しています。
+title:
+  ja: IMI 共通語彙基盤 コア語彙
+  en: IMI Common Vocabulary Core Vocabulary
+description:
+  ja: |-
+    IMI 共通語彙基盤のコア語彙 2.4.2 です。住所・施設・組織・人などを記述するための語（クラスとプロパティ）を、URI・ラベル・説明・定義域・値域とともに収録しています。
 
-  出典：IMI 情報共有基盤 共通語彙基盤 コア語彙 2.4.2。Queria が加工したものです。
+    出典：IMI 情報共有基盤 共通語彙基盤 コア語彙 2.4.2。Queria が加工したものです。
+  en: |-
+    Version 2.4.2 of the Core Vocabulary of the IMI Common Vocabulary Infrastructure. The dataset has the terms (classes and properties) used to describe addresses, facilities, organizations, people, and more, with their URI, label, description, domain, and range.
+
+    Source: IMI Information Sharing Infrastructure, Common Vocabulary Infrastructure, Core Vocabulary 2.4.2. Processed by Queria.
 image: cover.png
 topics:
   - 語彙
@@ -33,4 +40,6 @@ spatial_coverage: [JP]
 update_frequency: irregular
 schemas:
   - name: vocabulary
-    title: 語彙
+    title:
+      ja: 語彙
+      en: Vocabulary
