@@ -40,4 +40,6 @@ spatial_coverage: [JP]
 update_frequency: irregular
 schemas:
   - name: vocabulary
-    title: 語彙
+    title:
+      ja: 語彙
+      en: Vocabulary

@@ -1,9 +1,16 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: コア語彙の語
-description: |-
-  IMI コア語彙 2.4.2 の語です。1 行が 1 語で、クラス（住所型など「〜型」）とプロパティ（住所、緯度など）があります。
+title:
+  ja: コア語彙の語
+  en: Core vocabulary terms
+description:
+  ja: |-
+    IMI コア語彙 2.4.2 の語です。1 行が 1 語で、クラス（住所型など「〜型」）とプロパティ（住所、緯度など）があります。
 
-  - 語の URI は http://imi.go.jp/ns/core/rdf# に名前を続けたものです
+    - 語の URI は、`http://imi.go.jp/ns/core/rdf#` に語の名前を続けた文字列です
+  en: |-
+    Terms of the IMI Core Vocabulary 2.4.2. Each row is one term: a class (such as 住所型, "Address type") or a property (such as 住所, "address", or 緯度, "latitude").
+
+    - The URI of a term is `http://imi.go.jp/ns/core/rdf#` followed by the name of the term.
 sources: [core242]
 primary_key: [uri]
 columns:
@@ -25,7 +32,7 @@ columns:
     title: ラベル
   - name: label_en
     title: ラベル（英語）
-    description: 英語のラベルがある語だけ
+    description: 英語のラベルがある語のみ
   - name: description
     title: 説明
   - name: parent
@@ -39,4 +46,4 @@ columns:
     description: このプロパティの値の型。複数のときは | 区切り
   - name: source_sha256
     title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    description: この行の取得元ファイルの SHA-256。`source_files` テーブルの `sha256` に対応する

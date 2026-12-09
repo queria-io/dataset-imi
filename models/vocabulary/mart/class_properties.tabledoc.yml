@@ -1,9 +1,16 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: クラスとプロパティ
-description: |-
-  IMI コア語彙で、クラスが持てるプロパティです。1 行がクラスとプロパティの組で、値の型と最大の個数を持ちます。
+title:
+  ja: クラスとプロパティ
+  en: Class properties
+description:
+  ja: |-
+    IMI コア語彙で、クラスが持てるプロパティです。1 行がクラスとプロパティの組で、値の型と最大の個数を持ちます。
 
-  - 上位のクラスから受け継ぐプロパティは、上位のクラスの行にだけあります
+    - 上位のクラスから継承するプロパティは、上位のクラスの行にのみ収録しています
+  en: |-
+    Properties that each class of the IMI Core Vocabulary can have. Each row is a pair of a class and a property, with the value type and the maximum cardinality.
+
+    - Properties inherited from a superclass are listed only in the rows of that superclass.
 sources: [core242]
 columns:
   - name: version
@@ -22,4 +29,4 @@ columns:
     description: 持てる値の最大数。NULL は上限なし
   - name: source_sha256
     title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    description: この行の取得元ファイルの SHA-256。`source_files` テーブルの `sha256` に対応する
