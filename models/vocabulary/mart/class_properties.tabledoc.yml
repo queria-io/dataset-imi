@@ -14,19 +14,39 @@ description:
 sources: [core242]
 columns:
   - name: version
-    title: バージョン
+    title:
+      ja: バージョン
+      en: Version
   - name: class_name
-    title: クラス
-    description: "ic:住所型 のような短い形"
+    title:
+      ja: クラス
+      en: Class
+    description:
+      ja: "ic:住所型 のような短い形"
+      en: Short form such as "ic:住所型" (address type)
     dimension: categorical
   - name: property_name
-    title: プロパティ
+    title:
+      ja: プロパティ
+      en: Property
   - name: value_type
-    title: 値の型
-    description: クラス（ic:コード型 など）かデータ型（xsd:string など）
+    title:
+      ja: 値の型
+      en: Value type
+    description:
+      ja: クラス（ic:コード型 など）かデータ型（xsd:string など）
+      en: Class (such as "ic:コード型" (code type)) or data type (such as xsd:string)
   - name: max_cardinality
-    title: 最大の個数
-    description: 持てる値の最大数。NULL は上限なし
+    title:
+      ja: 最大の個数
+      en: Maximum count
+    description:
+      ja: 持てる値の最大数。NULL は上限なし
+      en: Maximum number of values it can have. NULL means no upper limit
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行の取得元ファイルの SHA-256。`source_files` テーブルの `sha256` に対応する
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行の取得元ファイルの SHA-256。`source_files` テーブルの `sha256` に対応する
+      en: SHA-256 of the source file of this row. Corresponds to `sha256` in the `source_files` table

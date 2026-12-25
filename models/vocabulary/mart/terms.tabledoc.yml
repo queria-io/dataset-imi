@@ -15,35 +15,73 @@ sources: [core242]
 primary_key: [uri]
 columns:
   - name: version
-    title: バージョン
+    title:
+      ja: バージョン
+      en: Version
   - name: uri
     title: URI
   - name: name
-    title: 語
-    description: URI の名前の部分。ic:住所型 の 住所型
+    title:
+      ja: 語
+      en: Word
+    description:
+      ja: URI の名前の部分。ic:住所型 の 住所型
+      en: Name part of the URI. The "住所型" (address type) of ic:住所型
   - name: kind
-    title: 種類
-    description: class・property・datatype。それ以外は RDF の型の URI
+    title:
+      ja: 種類
+      en: Kind
+    description:
+      ja: class・property・datatype。それ以外は RDF の型の URI
+      en: class, property, datatype. Otherwise the URI of the RDF type
     dimension: categorical
   - name: is_deprecated
-    title: 非推奨
-    description: 非推奨になった語なら true
+    title:
+      ja: 非推奨
+      en: Deprecated
+    description:
+      ja: 非推奨になった語なら true
+      en: true if the term is deprecated
   - name: label_ja
-    title: ラベル
+    title:
+      ja: ラベル
+      en: Label
   - name: label_en
-    title: ラベル（英語）
-    description: 英語のラベルがある語のみ
+    title:
+      ja: ラベル（英語）
+      en: Label (English)
+    description:
+      ja: 英語のラベルがある語のみ
+      en: Only for terms that have an English label
   - name: description
-    title: 説明
+    title:
+      ja: 説明
+      en: Description
   - name: parent
-    title: 上位の語
-    description: "上位のクラスまたはプロパティ。複数のときは | 区切り"
+    title:
+      ja: 上位の語
+      en: Broader term
+    description:
+      ja: "上位のクラスまたはプロパティ。複数のときは | 区切り"
+      en: Superclass or superproperty. Separated by | when there are several
   - name: domain
-    title: 定義域
-    description: このプロパティを持つクラス。複数のときは | 区切り
+    title:
+      ja: 定義域
+      en: Domain
+    description:
+      ja: このプロパティを持つクラス。複数のときは | 区切り
+      en: Classes that have this property. Separated by | when there are several
   - name: range
-    title: 値域
-    description: このプロパティの値の型。複数のときは | 区切り
+    title:
+      ja: 値域
+      en: Value range
+    description:
+      ja: このプロパティの値の型。複数のときは | 区切り
+      en: Value type of this property. Separated by | when there are several
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行の取得元ファイルの SHA-256。`source_files` テーブルの `sha256` に対応する
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行の取得元ファイルの SHA-256。`source_files` テーブルの `sha256` に対応する
+      en: SHA-256 of the source file of this row. Corresponds to `sha256` in the `source_files` table
