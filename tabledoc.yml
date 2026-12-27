@@ -14,13 +14,22 @@ description:
     Source: IMI Information Sharing Infrastructure, Common Vocabulary Infrastructure, Core Vocabulary 2.4.2. Processed by Queria.
 image: cover.png
 topics:
-  - 語彙
-  - メタデータ
-  - データ標準
-  - 共通語彙
-  - IMI
-  - 共通語彙基盤
-  - RDF
+  ja:
+    - 語彙
+    - メタデータ
+    - データ標準
+    - 共通語彙
+    - IMI
+    - 共通語彙基盤
+    - RDF
+  en:
+    - vocabulary
+    - metadata
+    - data standards
+    - common vocabulary
+    - IMI
+    - Infrastructure for Multilayer Interoperability
+    - RDF
 language: ja
 licenses:
   - CC0-1.0
