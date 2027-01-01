@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "git": true,
+  "https": [
+    "https://imi.go.jp/ns/core/242/schema_rdf.zip"
+  ]
+}
