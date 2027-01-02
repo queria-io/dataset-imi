@@ -35,7 +35,6 @@ columns:
     description:
       ja: class・property・datatype。それ以外は RDF の型の URI
       en: class, property, datatype. Otherwise the URI of the RDF type
-    dimension: categorical
   - name: is_deprecated
     title:
       ja: 非推奨

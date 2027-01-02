@@ -26,7 +26,6 @@ columns:
     description:
       ja: "ic:住所型 のような短い形"
       en: Short form such as "ic:住所型" (address type)
-    dimension: categorical
   - name: property_name
     title:
       ja: プロパティ
